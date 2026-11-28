@@ -1,0 +1,21 @@
+
+[
+  {"name": "SEC Network", "group": "Sports"},
+  {"name": "NBC WPXI Pittsburgh", "group": "Local"},
+  {"name": "ACC Digital Network", "group": "Sports"},
+  {"name": "ESPN", "group": "Sports"},
+  {"name": "ESPNU", "group": "Sports"},
+  {"name": "ESPN2", "group": "Sports"},
+  {"name": "Big Ten Network", "group": "Sports"},
+  {"name": "truTV West", "group": "Entertainment"},
+  {"name": "truTV", "group": "Entertainment"},
+  {"name": "Fox Sports 1", "group": "Sports"},
+  {"name": "Fox Sports 2", "group": "Sports"},
+  {"name": "Starz West", "group": "Movies"},
+  {"name": "Food Network", "group": "Entertainment"},
+  {"name": "Nosey", "group": "Entertainment"},
+  {"name": "Judge Nosey", "group": "Entertainment"},
+  {"name": "Game Show Network", "group": "Entertainment"},
+  {"name": "Adult Swim West", "group": "Entertainment"},
+  {"name": "BBC Drama US", "group": "Entertainment"}
+]
