@@ -1,0 +1,435 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="YOUR-TV">
+  <channel id="ACCDigitalNetwork.us@SD">
+    <display-name lang="US">ACC Digital Network</display-name>
+    <icon src="" />
+  </channel>
+  <channel id="Nosey.us@US">
+    <display-name lang="US">Nosey</display-name>
+    <icon src="" />
+  </channel>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261127015900 +0000" stop="20261127045900 +0000">
+    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
+    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261127045900 +0000" stop="20261127072900 +0000">
+    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
+    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261127072900 +0000" stop="20261127095900 +0000">
+    <title lang="zh">2022 Men's Lacrosse Championship -- Virginia vs. Syracuse</title>
+    <desc>The Cavaliers look to secure the 2022 ACC Championship in a matchup with the Orange in the Carrier Dome.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261127095900 +0000" stop="20261127130000 +0000">
+    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
+    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261127130000 +0000" stop="20261127143000 +0000">
+    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
+    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261127143000 +0000" stop="20261127160000 +0000">
+    <title lang="zh">Basketball Replay</title>
+    <desc>The Blue Devils host the reigning champion Gators in the ACC-SEC Challenge. On Dec 02, 2025.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261127160000 +0000" stop="20261127180000 +0000">
+    <title lang="zh">College Basketball</title>
+    <desc>The No. 16 Tar Heels (7-1) and Hoyas (6-2) meet for the first time since the 2007 NCAA Tournament's Elite Eight, when Georgetown won 96-84 in overtime. North Carolina's 6-foot-10 freshman Caleb Wilson averages 19.3 points and 10.1 rebounds per game.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261127180000 +0000" stop="20261127183000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Demon Deacons look to extend their winning streak to eight in a row.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261127183000 +0000" stop="20261127190000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Hurricanes host the Hokies looking to finish the season strong.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261127190000 +0000" stop="20261127210000 +0000">
+    <title lang="zh">Basketball Replay</title>
+    <desc>Scottie Barnes and Tre Mann face off in a rivalry battle. From Dec. 12, 2020.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261127210000 +0000" stop="20261128010000 +0000">
+    <title lang="zh">Football Classic</title>
+    <desc>It's #1 vs. #2 in the nation to finish the regular season. From Nov. 30, 1996.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128010000 +0000" stop="20261128050000 +0000">
+    <title lang="zh">Football Replay</title>
+    <desc>The Seminoles outscore the Gators in an offensive rivalry duel. From Nov. 25, 2023.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128050000 +0000" stop="20261128083000 +0000">
+    <title lang="zh">Football Classic</title>
+    <desc>Sophomore quarterback Daniel Jones led the Duke Blue Devils against the Wake Forest Demon Deacons. From Nov. 25, 2017.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128083000 +0000" stop="20261128120000 +0000">
+    <title lang="zh">Football Replay</title>
+    <desc>Dre Bly and the Tar Heels take down the Wolfpack in Charlotte. From Nov. 28, 1998.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128120000 +0000" stop="20261128133000 +0000">
+    <title lang="zh">Basketball Replay</title>
+    <desc>The Tar Heels battle #1-ranked UConn and Emeka Okafor.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128133000 +0000" stop="20261128140000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Blue Devils host the Tigers in football action.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128140000 +0000" stop="20261128143000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Demon Deacons look to extend their winning streak to eight in a row.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128143000 +0000" stop="20261128150000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Eagles host the Orange in Week 12 play.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128150000 +0000" stop="20261128153000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The oldest rivalry in the South meets for the 131st time.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128153000 +0000" stop="20261128160000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Wolfpack head to Tallahassee in ACC football play.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128160000 +0000" stop="20261128163000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Hurricanes host the Hokies looking to finish the season strong.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128163000 +0000" stop="20261128170000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Cardinals host the Panthers in Week 12 football action.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128170000 +0000" stop="20261128173000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>A battle in Northern California as the Golden Bears host the Cardinal.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128173000 +0000" stop="20261128190000 +0000">
+    <title lang="zh">Basketball Replay</title>
+    <desc>The Blue Devils host the reigning champion Gators in the ACC-SEC Challenge. On Dec 02, 2025.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128190000 +0000" stop="20261128193000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Blue Devils host the Tigers in football action.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128193000 +0000" stop="20261128200000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Demon Deacons look to extend their winning streak to eight in a row.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128200000 +0000" stop="20261128203000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Eagles host the Orange in Week 12 play.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128203000 +0000" stop="20261128210000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The oldest rivalry in the South meets for the 131st time.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128210000 +0000" stop="20261128213000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Wolfpack head to Tallahassee in ACC football play.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128213000 +0000" stop="20261128220000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Hurricanes host the Hokies looking to finish the season strong.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128220000 +0000" stop="20261128223000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>The Cardinals host the Panthers in Week 12 football action.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128223000 +0000" stop="20261128230000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>A battle in Northern California as the Golden Bears host the Cardinal.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128230000 +0000" stop="20261128233000 +0000">
+    <title lang="zh">Fast Cast</title>
+    <desc>Miami rounds out its regular season with a solid road win.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261128233000 +0000" stop="20261129020000 +0000">
+    <title lang="zh">Football Replay</title>
+    <desc>Hofer Luke Kuechly and the Eagles head to Miami to tackle the Hurricanes.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261129020000 +0000" stop="20261129050000 +0000">
+    <title lang="zh">Football Replay</title>
+    <desc>The 2024 edition of the Commonwealth Cup from Blacksburg.</desc>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261129050000 +0000" stop="20261129080000 +0000">
+    <title lang="zh">Football Replay</title>
+    <desc>Down to the wire in Mack Brown's last game as Tar Heels coach.</desc>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261129080000 +0000" stop="20261129120000 +0000">
+    <title lang="zh">Football Classic</title>
+    <desc>It's #1 vs. #2 in the nation to finish the regular season. From Nov. 30, 1996.</desc>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261129120000 +0000" stop="20261130000000 +0000">
+    <title lang="zh">Football Replay</title>
+    <desc>The Wolfpack picked up the rivalry win in Chapel Hill in overtime. From Nov. 25, 2022.</desc>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261127030000 +0000" stop="20261127070000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261127070000 +0000" stop="20261127110000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261127110000 +0000" stop="20261127150000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261127150000 +0000" stop="20261127190000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261127190000 +0000" stop="20261127230000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261127230000 +0000" stop="20261128030000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261127</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261128030000 +0000" stop="20261128070000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261128070000 +0000" stop="20261128110000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261128110000 +0000" stop="20261128150000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261128150000 +0000" stop="20261128190000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261128190000 +0000" stop="20261128230000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261128230000 +0000" stop="20261129030000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261129030000 +0000" stop="20261129070000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261129070000 +0000" stop="20261129110000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261129110000 +0000" stop="20261130000000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+</tv>
