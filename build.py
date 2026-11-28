@@ -1,15 +1,14 @@
 
 import json
-import os
 import re
 import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SOURCE = os.environ.get(
-    "M3U_SOURCE",
-    "https://iptv-org.github.io/iptv/index.m3u"
-)
+
+SOURCE = "https://iptv-org.github.io/iptv/languages/eng.m3u"
+
+GUIDE = "https://raw.githubusercontent.com/wbchavoc/YOUR-TV/main/guide.xml"
 
 def normalize(name):
     name = re.sub(r"\([^)]*\)", "", name)
@@ -19,21 +18,36 @@ with open(ROOT / "channels.json", encoding="utf-8") as f:
     channels = json.load(f)
 
 aliases = {
-    "NBC WPXI Pittsburgh": ["WPXI", "WPXI-DT1", "NBC Pittsburgh"],
-    "ACC Digital Network": ["ACCDN", "ACC Digital Network"],
+    "NBC WPXI Pittsburgh": [
+        "WPXI", "WPXI-DT1", "NBC Pittsburgh",
+        "WPXI NBC", "WPXI-TV"
+    ],
+    "ACC Digital Network": [
+        "ACCDN", "ACC Digital Network"
+    ],
     "Fox Sports 1": ["FS1", "FOX Sports 1"],
     "Fox Sports 2": ["FS2", "FOX Sports 2"],
     "Big Ten Network": ["BTN", "Big Ten Network"],
-    "Game Show Network": ["GSN", "Game Show Network"],
+    "ESPNU": ["ESPNU", "ESPN U"],
+    "truTV": ["truTV", "truTV East"],
+    "truTV West": ["truTV West", "truTV Pacific"],
+    "Starz West": ["Starz West", "Starz Pacific"],
+    "Game Show Network": [
+        "GSN", "Game Show Network",
+        "Game Show Network East"
+    ],
+    "Adult Swim West": [
+        "Adult Swim West", "Adult Swim Pacific"
+    ],
     "BBC Drama US": ["BBC Drama", "BBC Drama US"]
 }
 
 request = urllib.request.Request(
     SOURCE,
-    headers={"User-Agent": "DYLIO-STREMIO/1.0"}
+    headers={"User-Agent": "YOUR-TV/1.0"}
 )
 
-with urllib.request.urlopen(request, timeout=90) as response:
+with urllib.request.urlopen(request, timeout=120) as response:
     playlist = response.read().decode("utf-8-sig")
 
 entries = []
@@ -51,7 +65,7 @@ for line in playlist.splitlines():
         metadata = None
 
 output = [
-    '#EXTM3U x-tvg-url="https://raw.githubusercontent.com/wbchavoc/DYLIO-STREMIO/main/guide.xml"'
+    f'#EXTM3U x-tvg-url="{GUIDE}" url-tvg="{GUIDE}"'
 ]
 
 found = []
