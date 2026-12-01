@@ -24,742 +24,6 @@
     <display-name lang="US">Nicktoons</display-name>
     <icon src="" />
   </channel>
-  <programme channel="Boomerang.us@SD" start="20261130000000 +0000" stop="20261130003000 +0000">
-    <title lang="zh">What's New Scooby-Doo?</title>
-    <desc>While in Tokyo the gang suspects that Shaggy has fallen victim to a curse that turns him into a monster.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130003000 +0000" stop="20261130010000 +0000">
-    <title lang="zh">Codename: Kids Next Door</title>
-    <desc>Lizzie fixes a romantic lunch for Nigel; a quest for Rainbow Munchies takes place.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130010000 +0000" stop="20261130013000 +0000">
-    <title lang="zh">Codename: Kids Next Door</title>
-    <desc>Numbah One teams up with an adult to battle school ties; the Kids must save a child from a clothes avalanche.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130013000 +0000" stop="20261130020000 +0000">
-    <title lang="zh">Chowder</title>
-    <desc>Mung forces Chowder to play sports with the others; Mung gets the cold shoulder when he forgets his wedding anniversary.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130020000 +0000" stop="20261130023000 +0000">
-    <title lang="zh">Chowder</title>
-    <desc>Chowder accidentally puts Mung into a deep sleep; Chowder believes he has discovered a secret, magic spice.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130023000 +0000" stop="20261130024500 +0000">
-    <title lang="zh">Clarence</title>
-    <desc>After surprising Clarence with Martial Arts classes at the Aberdojo, Mary gets talked into joining the class herself.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130024500 +0000" stop="20261130030000 +0000">
-    <title lang="zh">Clarence</title>
-    <desc>When Chad realizes his lazy habits might be rubbing off on Clarence, he decides to participate in the Aberdale Marathon.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130030000 +0000" stop="20261130031500 +0000">
-    <title lang="zh">Clarence</title>
-    <desc>Clarence finds a fast friend in JT, who shows him some cool new music, a new outlook on life, and a sweet rat-tail; Clarence leans into the rat-tail lifestyle, discovering a whole new side of Aberdale he never knew existed.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130031500 +0000" stop="20261130033000 +0000">
-    <title lang="zh">Clarence</title>
-    <desc>After finding a mysterious new child in their neighborhood, Clarence, Jeff and Sumo show him around the town.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130033000 +0000" stop="20261130034000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>While enjoying a day at the beach, Tweety becomes stranded out at sea until Sylvester lends a hand to rescue him.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130034000 +0000" stop="20261130035000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Wile E. Coyote uses glue, weights, rockets, and a female Road Runner costume to catch Road Runner.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130035000 +0000" stop="20261130040000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Yosemite Sam tries to capture Bugs Bunny so he can be tossed to the lions.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130040000 +0000" stop="20261130041000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>While cooking a tin can, the Coyote spots the Road Runner, but making himself into a giant arrow doesn't catch the bird.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130041000 +0000" stop="20261130042000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>A man futilely struggles to make his fortune with a frog that sings and dances.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130042000 +0000" stop="20261130043000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Elmer Fudd, a millionaire with a yacht and mansion, is convinced he is a rabbit; Bugs then gets convinced by his psychiatrist that he is a human; in this role reversal, Bugs goes hunting for Fudd.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130043000 +0000" stop="20261130044000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Suzanne wants a real cat to play with; Sylvester runs into her yard after being chased by a bulldog, so she adopts him.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130044000 +0000" stop="20261130045000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Gophers occupy the new chest in Elmer's bedroom; the animals create a system to store their nuts in the chest; Elmer, frustrated by this discovery, attempts to remove the gophers but is unsuccessful.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130045000 +0000" stop="20261130050000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Mad scientist Elmer tries his best to make a "Jekyll and Hyde" potion, but his experiments always end in failure.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130050000 +0000" stop="20261130051000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>The hand of an unseen animator alters Bugs Bunny's world.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130051000 +0000" stop="20261130052000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Bugs goes trick-or-treating as a witch on Halloween, but when he calls at Witch Hazel's house, she treats him as a threat to her claim of being the ugliest witch of all.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130052000 +0000" stop="20261130053000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Bugs looks like dinner to two starving men on the Chattanooga Choo Choo.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130053000 +0000" stop="20261130054000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Tom and Jerry stop by a movie theater to watch their cartoons, leading to violence in the seats.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130054000 +0000" stop="20261130055000 +0000">
-    <title lang="zh">The Tom and Jerry Comedy Show</title>
-    <desc>Tom leaves the house.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130055000 +0000" stop="20261130060000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Jerry cannot break out of Tom's orbit even after leaving Earth and flying to outer space. However, a shiny medal and plenty of laughs make the endeavor worthwhile.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130060000 +0000" stop="20261130061000 +0000">
-    <title lang="zh">The Tom and Jerry Comedy Show</title>
-    <desc>Spike intervenes when Tom tries to catch Jerry.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130061000 +0000" stop="20261130062000 +0000">
-    <title lang="zh">The Tom and Jerry Comedy Show</title>
-    <desc>Tom pursues Jerry and Nibbles through a museum.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130062000 +0000" stop="20261130063000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Jerry's band is playing loudly late at night and Tom can't get to sleep.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130063000 +0000" stop="20261130064000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Frustrated by his inability to catch Jerry to date, Tom builds a mousetrap.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130064000 +0000" stop="20261130065000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>A supply satellite is launched into space and docked at a space station; using an X-ray machine, Jerry examines the charge and a large, ripe, delicious cheese is unloaded.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130065000 +0000" stop="20261130070000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Jerry's fairy godmother helps him torment Tom.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130070000 +0000" stop="20261130071000 +0000">
-    <title lang="zh">The Tom and Jerry Comedy Show</title>
-    <desc>Tom chases Jerry around a construction site.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130071000 +0000" stop="20261130072000 +0000">
-    <title lang="zh">The Tom and Jerry Comedy Show</title>
-    <desc>Tom tries to lure Jerry and Nibbles with music.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130072000 +0000" stop="20261130073000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Tom tries to teach his son how to catch mice.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130073000 +0000" stop="20261130080000 +0000">
-    <title lang="zh">The Scooby-Doo Show</title>
-    <desc>The gang investigates the mystery surrounding a high-voltage ghost who plans to destroy the local power plant.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130080000 +0000" stop="20261130083000 +0000">
-    <title lang="zh">The Scooby-Doo Show</title>
-    <desc>Shaggy's uncle has inherited the old King Arthur castle and sent it to New England stone by stone; while visiting, the gang learns that he's also brought back the ghosts of Merlin and the Black Knight.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130083000 +0000" stop="20261130090000 +0000">
-    <title lang="zh">What's New Scooby-Doo?</title>
-    <desc>While in Tokyo the gang suspects that Shaggy has fallen victim to a curse that turns him into a monster.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130090000 +0000" stop="20261130093000 +0000">
-    <title lang="zh">Codename: Kids Next Door</title>
-    <desc>Lizzie fixes a romantic lunch for Nigel; a quest for Rainbow Munchies takes place.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130093000 +0000" stop="20261130100000 +0000">
-    <title lang="zh">Codename: Kids Next Door</title>
-    <desc>Numbah One teams up with an adult to battle school ties; the Kids must save a child from a clothes avalanche.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130100000 +0000" stop="20261130103000 +0000">
-    <title lang="zh">Chowder</title>
-    <desc>Mung forces Chowder to play sports with the others; Mung gets the cold shoulder when he forgets his wedding anniversary.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130103000 +0000" stop="20261130110000 +0000">
-    <title lang="zh">Chowder</title>
-    <desc>Chowder accidentally puts Mung into a deep sleep; Chowder believes he has discovered a secret, magic spice.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130110000 +0000" stop="20261130111500 +0000">
-    <title lang="zh">Clarence</title>
-    <desc>After surprising Clarence with Martial Arts classes at the Aberdojo, Mary gets talked into joining the class herself.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130111500 +0000" stop="20261130113000 +0000">
-    <title lang="zh">Clarence</title>
-    <desc>When Chad realizes his lazy habits might be rubbing off on Clarence, he decides to participate in the Aberdale Marathon.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130113000 +0000" stop="20261130114500 +0000">
-    <title lang="zh">Clarence</title>
-    <desc>Clarence finds a fast friend in JT, who shows him some cool new music, a new outlook on life, and a sweet rat-tail; Clarence leans into the rat-tail lifestyle, discovering a whole new side of Aberdale he never knew existed.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130114500 +0000" stop="20261130120000 +0000">
-    <title lang="zh">Clarence</title>
-    <desc>After finding a mysterious new child in their neighborhood, Clarence, Jeff and Sumo show him around the town.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130120000 +0000" stop="20261130123000 +0000">
-    <title lang="zh">What's New Scooby-Doo?</title>
-    <desc>The gang heads to Mexico for the Enduro Slam 5000 off-road race.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130123000 +0000" stop="20261130130000 +0000">
-    <title lang="zh">What's New Scooby-Doo?</title>
-    <desc>Six priceless puppies and Scooby-Doo are kidnapped.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130130000 +0000" stop="20261130131000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Rhode Island Red, Foghorn's rival and college chum, visits his pal and wreaks havoc at the barnyard.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130131000 +0000" stop="20261130132000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Desiring Sylvester to teach him to catch mice, Sylvester Jr. creates a pipe that summons a kangaroo instead.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130132000 +0000" stop="20261130133000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Sylvester must catch mice or lose his happy home.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130133000 +0000" stop="20261130134000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>A mad scientist sends a sexy rabbit-robot to lure Bugs in as food for his monster.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130134000 +0000" stop="20261130135000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>A circus is being set up above Bugs' home and the lion cage is placed directly above the hole.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130135000 +0000" stop="20261130140000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Daffy Duck plays Cluck Trent by day and Stupor Duck by night to fight evil in a Superman parody.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130140000 +0000" stop="20261130141000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>When Tom awakens after a bad dream, his real circumstances remind him of his horror.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130141000 +0000" stop="20261130142000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Jerry sees a load of cheese being loaded onto a cargo ship and tries a variety of tricks to board, but Tom is a security guard who tries to stop him.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130142000 +0000" stop="20261130143000 +0000">
-    <title lang="zh">The Tom and Jerry Comedy Show</title>
-    <desc>Tom has a problem when his owner takes pity on Jerry and orders the cat to protect the little mouse or face serious consequences.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130143000 +0000" stop="20261130144000 +0000">
-    <title lang="zh">The Tom and Jerry Comedy Show</title>
-    <desc>Aunt Henrietta's talking parrot, Bertram, teams up with Jerry to frustrate Tom.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130144000 +0000" stop="20261130145000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Droopy and Barney Bear seek shelter in an old house during a rainstorm; they soon find themselves unable to leave the building, which appears to be abandoned.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130145000 +0000" stop="20261130150000 +0000">
-    <title lang="zh">The New Adventures of Tom &amp; Jerry</title>
-    <desc>A new colorful take on the classic characters but still with all the madcap slapstick and mayhem.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130150000 +0000" stop="20261130153000 +0000">
-    <title lang="zh">The Marvelous Misadventures of Flapjack</title>
-    <desc>Capt. K'nuckles wants to prove that he is a legitimate captain; Flap wants to prove that he is a real adventurer.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130153000 +0000" stop="20261130160000 +0000">
-    <title lang="zh">The Marvelous Misadventures of Flapjack</title>
-    <desc>Bubbie's got a tummy ache and only Flapjack can help; Flap and K'nuckles watch Doctor Barber's office while he's gone.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130160000 +0000" stop="20261130163000 +0000">
-    <title lang="zh">Ben 10</title>
-    <desc>Ben's summer cold causes strange side effects in his alien forms while he tries to deal with a cockroach monster.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130163000 +0000" stop="20261130170000 +0000">
-    <title lang="zh">Ben 10</title>
-    <desc>Grandpa Max's past begins to come to light; a healed Vilgax decides to go after the Omnitrix prototype himself, instead of relying on mercenaries and subordinates.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130170000 +0000" stop="20261130173000 +0000">
-    <title lang="zh">Ben 10</title>
-    <desc>After the battle with Vilgax, Grandpa Max tells Ben and Gwen about his past tracking extraterrestrials.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130173000 +0000" stop="20261130180000 +0000">
-    <title lang="zh">The Powerpuff Girls</title>
-    <desc>Mojo the Kid robs a bank and forces the sheriff out of town.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130180000 +0000" stop="20261130183000 +0000">
-    <title lang="zh">Captain Planet and the Planeteers</title>
-    <desc>The Planeteers gain a new ally and plan their escape from the island.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130183000 +0000" stop="20261130190000 +0000">
-    <title lang="zh">Captain Planet and the Planeteers</title>
-    <desc>Wheeler messes up and questions his abilities as a Planeteer; he accepts a proposal to alter history to create a timeline where he doesn't join the Planeteers.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130190000 +0000" stop="20261130191000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Local cat gossip says that Sylvester is no longer a great mouse catcher; to prove them wrong Sylvester takes his son mouse-catching.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130191000 +0000" stop="20261130192000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Daffy Duck demands to be cast in a movie, just as the producer is looking for someone to act as Bugs Bunny's stunt double.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130192000 +0000" stop="20261130193000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>The Coyote relies on technology to try to capture Bugs Bunny.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130193000 +0000" stop="20261130194000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Bugs washes up on the island that Yosemite Sam has been living on for 20 years.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130194000 +0000" stop="20261130195000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Sylvester chases Tweety all the way out of the city and into the countryside, where all manner of obstacles await them.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130195000 +0000" stop="20261130200000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Sylvester learns of the consequences of his passion for birds.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130200000 +0000" stop="20261130201000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Coyote uses a bottle full of bees, a brick wall, a boulder in a catapult and a harpoon gun to try and catch the Road Runner.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130201000 +0000" stop="20261130202000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Kitten raised by an old eagle grows up learning how to fly; he uses his ability to save another cat.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130202000 +0000" stop="20261130203000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Bugs Bunny is confused when he awakes to find himself in a carrot patch in the middle of Tasmania, but things go from bad to worse when the Tasmanian Devil himself turns up.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130203000 +0000" stop="20261130204000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Elmer Fudd is hunting Bugs Bunny and chases him into an opera where they act out their characters.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130204000 +0000" stop="20261130205000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>A post-war baby boom overworks the storks, so Porky and Daffy lend a hand.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130205000 +0000" stop="20261130210000 +0000">
-    <title lang="zh">Looney Tunes</title>
-    <desc>Mad scientist Elmer tries his best to make a "Jekyll and Hyde" potion, but his experiments always end in failure.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130210000 +0000" stop="20261130211000 +0000">
-    <title lang="zh">Tom and Jerry Tales</title>
-    <desc>A simple snowball fight escalates into an all-out snow war when snowmen come to life.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130211000 +0000" stop="20261130212000 +0000">
-    <title lang="zh">The New Adventures of Tom &amp; Jerry</title>
-    <desc>A new colorful take on the classic characters but still with all the madcap slapstick and mayhem.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130212000 +0000" stop="20261130213000 +0000">
-    <title lang="zh">The Tom and Jerry Comedy Show</title>
-    <desc>Tom and Jerry become arch rivals for fame in the world of show business; Jerry, as a song and dance mouse, is in constant competition with Tom's lavish magic act until the cat's tricks backfire.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130213000 +0000" stop="20261130214000 +0000">
-    <title lang="zh">Tom and Jerry</title>
-    <desc>Tom's part-time job in a supermarket hits a snag when Jerry not only becomes a pest in the cheese department but when he turns the entire market into turmoil as he attempts to get Tom fired.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130214000 +0000" stop="20261130215000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Tom decides to go surfing but has problems with a shark and a rather tenacious starfish.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130215000 +0000" stop="20261130220000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Jerry uses radar to avoid any traps Tom has set up for him using food; Tom tries to dress up like a female mouse to trap Jerry, but he is foiled when other cats chase him.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130220000 +0000" stop="20261130221000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Tom's peaceful day at the beach is disturbed by Jerry.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130221000 +0000" stop="20261130222000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Jerry gets a dog to beat Tom up; he ends up in the hospital with the dog clinging to him by the teeth.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130222000 +0000" stop="20261130223000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Tom wounds a duckling while hunting in the woods; Jerry doctors little Quacker.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130223000 +0000" stop="20261130224000 +0000">
-    <title lang="zh">The New Adventures of Tom &amp; Jerry</title>
-    <desc>Jerry joins a circus as the escape artist Mousini with Tom as his co-star.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130224000 +0000" stop="20261130225000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Tom and Jerry battle it out with remote-controlled robots in the year 2565.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130225000 +0000" stop="20261130230000 +0000">
-    <title lang="zh">Tom &amp; Jerry</title>
-    <desc>Tom has house-sitting responsibilities at a mansion while the owner is away, but Jerry won't make it very relaxing.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130230000 +0000" stop="20261130233000 +0000">
-    <title lang="zh">The Scooby-Doo Show</title>
-    <desc>Scooby witnesses a robbery at a coin store by a weird zombie. The gang chases the thief to a toy factory and learns that something else is there.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="Boomerang.us@SD" start="20261130233000 +0000" stop="20261201000000 +0000">
-    <title lang="zh">The Scooby-Doo Show</title>
-    <desc>The gang investigates the weird happenings of ancient demons who are after a talisman that will drive them back into the iron lid of an underground city where they belong.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme channel="Boomerang.us@SD" start="20261201000000 +0000" stop="20261201003000 +0000">
     <title lang="zh">What's New Scooby-Doo?</title>
     <desc>The gang visits the hex girls at a Transylvanian castle and run into a real-life vampire.</desc>
@@ -1904,7 +1168,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Boomerang.us@SD" start="20261202135000 +0000" stop="20261203000000 +0000">
+  <programme channel="Boomerang.us@SD" start="20261202135000 +0000" stop="20261202140000 +0000">
     <title lang="zh">Looney Tunes</title>
     <desc>Featuring Bugs Bunny and Wile E. Coyote.</desc>
     <date>20261202</date>
@@ -1912,450 +1176,738 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130001200 +0000" stop="20261130003800 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>When SpongeBob unknowingly breaks a witch's curse, its victim insists on being cursed again; Larry begins to emulate Patrick when he finds out about his secret super strength.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202140000 +0000" stop="20261202141000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>After knocking Spike's pup in the mud, Tom has to clean him up and keep him that way.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130003800 +0000" stop="20261130010400 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Mr. Krabs makes a wish that he could talk to money; SpongeBob competes against a patty-making machine; Squidward trains SpongeBob for a dance contest.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202141000 +0000" stop="20261202142000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Using cheese as bait, Tom lures Jerry into a trap, but his meal gets stolen by a passing hawk.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130010400 +0000" stop="20261130013000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>When the circus comes to town and steals his customers away, Mr. Krabs tries to sabotage the show; Sandy spends the day solving everyone's issues, only to return home to her own monster of a problem.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202142000 +0000" stop="20261202143000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>After Jerry helps Spike remove a nail from his paw, Spike becomes Jerry's protector.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130013000 +0000" stop="20261130015600 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>When SpongeBob mistakes an escaped convict for his driving instructor, it is the new teacher who learns a lesson; Mr. Krabs sends SpongeBob in search of a missing toy, and SpongeBob finds himself lost in the lost-and-found.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202143000 +0000" stop="20261202144000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Jerry and a painted baby elephant keep trading places to confuse Tom.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130015600 +0000" stop="20261130022200 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob and his pals journey to the North Pole to give Santa a present.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202144000 +0000" stop="20261202145000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>The story of a waltzing mouse; a waltzing mouse dances, and Tom tries to catch him.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130022200 +0000" stop="20261130024800 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob discovers that Squidward has never actually tried a Krabby patty; a bully threatens SpongeBob.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202145000 +0000" stop="20261202150000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Spike the bulldog tries to teach his young son how to chase cats.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130024800 +0000" stop="20261130031400 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Mr. Krabs offers Patrick a job holding a sign at the Krusty Krab; SpongeBob and Patrick are accidentally locked in a toy store after it closes.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202150000 +0000" stop="20261202153000 +0000">
+    <title lang="zh">The Marvelous Misadventures of Flapjack</title>
+    <desc>Flapjack wants to mingle with children his own age; Lady Nickelbottoms gets herself a new dog.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130031400 +0000" stop="20261130034000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Mr. Krabs throws a company picnic to boost morale, but Plankton hosts his own picnic on the same day; Mr. Krabs tells SpongeBob tales from his old navy days.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202153000 +0000" stop="20261202160000 +0000">
+    <title lang="zh">The Marvelous Misadventures of Flapjack</title>
+    <desc>Bubbie's and K'nuckles' relationship comes to an end; advanced technology makes life a nightmare.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130034000 +0000" stop="20261130040700 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Mrs. Puff sends SpongeBob far away to a driving school in Klopnod; Slappy brings his macabre sensibilities to the Krusty Krab when he's hired there as a server.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202160000 +0000" stop="20261202163000 +0000">
+    <title lang="zh">Ben 10</title>
+    <desc>Ben is transferred to a spaceship, but he is shackled to Kevin; they must fight together to escape a spaceship.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130040700 +0000" stop="20261130043300 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Plankton takes self-defense lessons from Sandy; Mr. Krabs hits the gym after a beach challenge from Larry.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202163000 +0000" stop="20261202170000 +0000">
+    <title lang="zh">Ben 10</title>
+    <desc>Ben joins forces with a group of alien superheroes to combat plans by two bounty hunters to build a bomb that is powerful enough to destroy the galaxy.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130043300 +0000" stop="20261130045900 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>When Santa doesn't show up on Christmas morning, everyone in Bikini Bottom blames SpongeBob for getting their hopes up.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202170000 +0000" stop="20261202173000 +0000">
+    <title lang="zh">Ben 10</title>
+    <desc>Max nearly runs over a summer camp attendee who has decided to run away; they agree to take him back to camp.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130045900 +0000" stop="20261130052500 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob and Patrick have their peaceful day of jelly fishing disturbed by Sandy's competitive nature; SpongeBob pulls from Squidward's shirt a loose string that never seems to end.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202173000 +0000" stop="20261202180000 +0000">
+    <title lang="zh">The Powerpuff Girls</title>
+    <desc>The Professor and the girls vacation at the Townsville Swamp; twenty stories tall, the girls try to stop Mojo Jojo.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130052500 +0000" stop="20261130055100 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>When the key to the vault holding the Krabby Patty recipe is lost, SpongeBob must locate it before the recipe is lost forever.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202180000 +0000" stop="20261202183000 +0000">
+    <title lang="zh">Captain Planet and the Planeteers</title>
+    <desc>Seeking to make a quick buck during a labor strike, Sly steals an untested microbe designed to render landfills obsolete.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130055100 +0000" stop="20261130061700 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Plankton hires Patrick to create advertising slogans for the Chum Bucket; SpongeBob helps Plankton find the perfect anniversary gift for Karen.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202183000 +0000" stop="20261202190000 +0000">
+    <title lang="zh">Captain Planet and the Planeteers</title>
+    <desc>Looten Plunder schemes to steal the world's forests; he schemes to monopolize clean air and charge exorbitant prices for his wares.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130061700 +0000" stop="20261130064300 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Mr. Krabs and SpongeBob hide the health inspector's body; SpongeBob and Patrick throw out their new TV and keep the box.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202190000 +0000" stop="20261202191000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Sylvester Cat decides to teach his son, Junior, the facts of feline life when he befriends a bird named Spike.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130064300 +0000" stop="20261130071000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>The houses on Conch Street come alive and go on an adventure to save Patrick's rock; Sandy upgrades SpongeBob with robotic parts after he injures his patty flipping arm.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202191000 +0000" stop="20261202192000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Daffy Duck opens a bar across the street from Porky Pig's bar.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130071000 +0000" stop="20261130073600 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Everyone in Bikini Bottom competes in a worm-sled race to the South Pole.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202192000 +0000" stop="20261202193000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Sylvester is coached in mouse catching.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130073600 +0000" stop="20261130080200 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Squidward spends a day at the laundromat with his fellow Bikini Bottomites; SpongeBob and Patrick must track down Old Man Jenkins' prized worm hog.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202193000 +0000" stop="20261202194000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Sylvester, Foghorn, Henery Hawk and the dog all battle it out; Sylvester wants the dog's bone, and Henery Hawk is in the middle of Foghorn and Sylvester, trying to decide who is the real chicken to eat.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130080200 +0000" stop="20261130082900 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob inadvertently helps Plankton get all the citizens of Bikini Bottom on Santa's naughty list.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202194000 +0000" stop="20261202195000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Bugs Bunny and Daffy Duck travel to Nepal.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130082900 +0000" stop="20261130085500 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Sandy leads the scouts through space for scientific exploration, where SpongeBob finds life exists in the form of a Krabby Patty, Sandy studies the moon's gravitational effect on nuts, and Squidward goes to the dark side.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202195000 +0000" stop="20261202200000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Wile E. Coyote tries to stop Road Runner by tripping him, luring him into a hole, and giving him iron bird seed.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130085500 +0000" stop="20261130092100 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob and Patrick discover a surprising link to their favorite Kelpbed Kid; chaos ensues as everyone in Bikini Bottom starts meeping.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202200000 +0000" stop="20261202201000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Wile E. Coyote becomes Bugs' new neighbor; while the Coyote pretends to be his friend, his real intentions shine.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130092100 +0000" stop="20261130094700 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Everyone in Bikini Bottom competes in a worm-sled race to the South Pole.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202201000 +0000" stop="20261202202000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>A tired businessman goes to Elmer's hotel for some peace and quiet; the only problem is that Daffy is a bellman who doesn't know how to be quiet; every time the businessman is disturbed he hits Elmer, which turns out to be a lot.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130094700 +0000" stop="20261130101300 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Squidward is stuck indoors with SpongeBob and Patrick during a storm; Plankton creates an underground restaurant that threatens to put the Krusty Krab out of business.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202202000 +0000" stop="20261202203000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Bugs tries to protect a castle by kicking Sam the Terrible out and not letting him back in.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130101300 +0000" stop="20261130104000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Squidward must figure out whodunit after a mysterious stranger vandalizes Mrs. Puff's Boating School; Squidward enters a gardening competition but struggles to keep up with SpongeBob's naturally green thumb.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202203000 +0000" stop="20261202204000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Coyote uses a slingshot and a grenade in a toy airplane to try and catch the Road Runner.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130104000 +0000" stop="20261130110600 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob and Patrick throw snowballs at Squidward; Mr. Krabs has a garage sale.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202204000 +0000" stop="20261202205000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Road Runner runs so fast the road warps, frustrating the Coyote's attempts to catch him using products like a rocket-powered motorcycle and magnet to no avail, leading to his usual, painful failure.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130110600 +0000" stop="20261130113200 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Patrick inducts SpongeBob into his prestigious society of dullards and doofuses; Patrick takes his grime to a new extreme, playing around in so much trash that he becomes unrecognizable.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202205000 +0000" stop="20261202210000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>The Tasmanian Devil escapes from captivity aboard a cargo ship and runs ashore, where the hungry beast decides to eat Bugs Bunny.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130113200 +0000" stop="20261130115800 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Patrick invents a new board game and invites SpongeBob, Sandy and Squidward to play it with him; after accidentally flushing Mr. Krabs' safe, SpongeBob and Squidward must go into the sewers to find it.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202210000 +0000" stop="20261202211000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>A duckling gets left behind and Jerry tries to teach him to swim, but Tom tries to catch the duck.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130115800 +0000" stop="20261130122400 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob, Patrick and Squidward are locked in a time capsule; SpongeBob and Patrick build a dream world for Squidward.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202211000 +0000" stop="20261202212000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Tom is told he won't get any more food from the ranch cook until he gets rid of Jerry.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130122400 +0000" stop="20261130125000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob and his friends prepare for King Neptune's birthday party at the Krusty Krab.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202212000 +0000" stop="20261202213000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Spike the bulldog warns Tom not to wake up his sleeping son Tyke.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130125000 +0000" stop="20261130131600 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Plankton creates a gas that turns everyone at the Krusty Krab into babies; SpongeBob trades places with a French chef from a fancy restaurant.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202213000 +0000" stop="20261202214000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Professor Jerry teaches Nibbles how to outwit cats.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130131600 +0000" stop="20261130134200 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Pearl's growing appetite leads Mr. Krabs to sneak into his friends' houses to find some free food; SpongeBob gets stuck in his wringer after showering.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202214000 +0000" stop="20261202215000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Tom pursues Jerry and Nibbles after they turn the kitchen into a skating rink.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130134200 +0000" stop="20261130140800 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>When SpongeBob gets a pair of long pants, they change his life in unexpected ways; when Larry the Lobster opens a new gym in Bikini Bottom, SpongeBob becomes his best customer.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202215000 +0000" stop="20261202220000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Butch disguises himself as a baby to get fed by Tom.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130140800 +0000" stop="20261130143400 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Squidward gets his own public access television show; Squidward becomes jealous of SpongeBob and tries to sabotage his dance audition.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202220000 +0000" stop="20261202221000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Tom and Jerry are befriended by a mouse named Topo while touring Naples, Italy.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130143400 +0000" stop="20261130150000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Stardom goes to SpongeBob's head after he appears in Krabs' low-budget commercial; Squidward becomes impoverished.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202221000 +0000" stop="20261202222000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>The husband and wife decide either Tom or Spike must go.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130150000 +0000" stop="20261130152500 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Mr. Krabs turns the Krusty Krab into a jailhouse after Plankton breaks the law; SpongeBob and Patrick turn the pineapple into a mobile home to take Squidward on the road trip he deserves.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202222000 +0000" stop="20261202223000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>After deciding to fly south for winter, Quacker inadvertently lands on Tom's plate.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130152500 +0000" stop="20261130155000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob decides to clean up Bikini Bottom; the Krusty Crew take on cafeteria duty at Pearl's school.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202223000 +0000" stop="20261202224000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Spike tries to ensure that he and his son have a peaceful picnic.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130155000 +0000" stop="20261130161500 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob and Patrick sneak into the Treedome; Gary follows Patrick around, and SpongeBob becomes jealous.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202224000 +0000" stop="20261202225000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Jerry paints Tom white and sells him to a pet shop, only to have Joan buy the mouse and bring him home.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130161500 +0000" stop="20261130163000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Plankton's family open their own restaurant directly next to the Chum Bucket; SpongeBob suddenly finds everything funny, much to everyone's annoyance.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202225000 +0000" stop="20261202230000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Jerry teaches Tuffy a lesson on what it means to be a brave Mouseketeer.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130163000 +0000" stop="20261130165500 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob tries to stay clean for picture day at school; Mr. Krabs puts Patrick to work at the Krusty Krab; SpongeBob's parents are missing.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202230000 +0000" stop="20261202233000 +0000">
+    <title lang="zh">The Scooby-Doo Show</title>
+    <desc>In Washington D.C., the gang gets locked up in the Smithsonian Institute for the night.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130165500 +0000" stop="20261130172000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>When Sandy tries to study SpongeBob and Patrick's behavioral patterns, her science experiment goes awry; after following Plankton's advice, Mr. Krabs decides to marry the only thing he has ever loved - money.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261202233000 +0000" stop="20261203000000 +0000">
+    <title lang="zh">The Scooby-Doo Show</title>
+    <desc>Scooby and the gang try to uncover the mystery behind the strange appearance of vampire bats at their friend's 18th birthday party.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130172000 +0000" stop="20261130174500 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Pearl's growing appetite leads Mr. Krabs to sneak into his friends' houses to find some free food; SpongeBob gets stuck in his wringer after showering.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203000000 +0000" stop="20261203003000 +0000">
+    <title lang="zh">What's New Scooby-Doo?</title>
+    <desc>While attending the Grind Games, the gang runs into the ghost of an Alcatraz prisoner who is targeting members of the competition.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130174500 +0000" stop="20261130181000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob tries to convince a bouncer that he is tough enough for the Salty Spitoon; Squidward's archenemy returns.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203003000 +0000" stop="20261203010000 +0000">
+    <title lang="zh">Codename: Kids Next Door</title>
+    <desc>When the Kids Next Door discover a plan to ruin Christmas, they must team up with Elfa Strike to save the day.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130181000 +0000" stop="20261130183500 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Gary is given a set of limbs to keep up with SpongeBob, but soon makes his owner look sluggish; Plankton practices ruling the world by shrinking himself and declaring himself king of SpongeBob's aquarium.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203010000 +0000" stop="20261203013000 +0000">
+    <title lang="zh">Codename: Kids Next Door</title>
+    <desc>The Kids think the school elections might be rigged.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130183500 +0000" stop="20261130190000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Plankton masquerades as Gary to steal the Krabby Patty formula; SpongeBob and Patrick play hide and seek.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203013000 +0000" stop="20261203020000 +0000">
+    <title lang="zh">Chowder</title>
+    <desc>Chowder goes on a wild chase to retrieve his hat; Mung attempts to curb Chowder's constant scatterbrained behavior.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130190000 +0000" stop="20261130192600 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob applies for a job as a fry cook at Krusty Krab; Squidward's lawn; SpongeBob meets Sandy Cheeks.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203020000 +0000" stop="20261203023000 +0000">
+    <title lang="zh">Chowder</title>
+    <desc>Feeling underappreciated, Schnitzel decides to quit, but Mung and Chowder try to convince him to come back.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130192600 +0000" stop="20261130195200 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob and Patrick paint Mr. Krabs's living room; Krusty Krab training video.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203023000 +0000" stop="20261203024500 +0000">
+    <title lang="zh">Clarence</title>
+    <desc>When Chelsea's cat goes missing, she is hesitant to ask for help, but Clarence is determined to find the lost pet.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130195200 +0000" stop="20261130201800 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>When Santa doesn't show up on Christmas morning, everyone in Bikini Bottom blames SpongeBob for getting their hopes up.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203024500 +0000" stop="20261203030000 +0000">
+    <title lang="zh">Clarence</title>
+    <desc>With Jeff on vacation, Sumo and Clarence challenge each other to increasingly absurd and extreme dares.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130201800 +0000" stop="20261130204400 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Patrick invents a new board game and invites SpongeBob, Sandy and Squidward to play it with him; after accidentally flushing Mr. Krabs' safe, SpongeBob and Squidward must go into the sewers to find it.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203030000 +0000" stop="20261203031500 +0000">
+    <title lang="zh">Clarence</title>
+    <desc>Clarence uses a special jack-o-lantern to enter people's dreams, and learns that something is causing his friends to have nightmares.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130204400 +0000" stop="20261130211000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>Lady Upturn becomes Squidward's patron and introduces his music to her rich friends; Squidward tries to disprove aliens until he has a close encounter with one.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203031500 +0000" stop="20261203033000 +0000">
+    <title lang="zh">Clarence</title>
+    <desc>Fostering newfound intellectual Sumo.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130211000 +0000" stop="20261130213600 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob and Patrick create their own zoo that is made entirely of bubbles; the Krusty Krab goes under emergency quarantine, but no one knows who is carrying the mysterious illness.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203033000 +0000" stop="20261203034000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Sylvester Cat decides to teach his son, Junior, the facts of feline life when he befriends a bird named Spike.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130213600 +0000" stop="20261130220200 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob and Patrick throw snowballs at Squidward; Mr. Krabs has a garage sale.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203034000 +0000" stop="20261203035000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Daffy Duck opens a bar across the street from Porky Pig's bar.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130220200 +0000" stop="20261130222800 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob and Patrick exchange tiny living versions of themselves; Plankton tells his grandma that he owns the Krusty Krab, but must keep the lie going when she comes to visit.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203035000 +0000" stop="20261203040000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Sylvester is coached in mouse catching.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130222800 +0000" stop="20261130225400 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>While researching his family tree, SpongeBob discovers that one of his ancestors was a famous chili-slinger named SpongeBuck.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203040000 +0000" stop="20261203041000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Sylvester, Foghorn, Henery Hawk and the dog all battle it out; Sylvester wants the dog's bone, and Henery Hawk is in the middle of Foghorn and Sylvester, trying to decide who is the real chicken to eat.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130225400 +0000" stop="20261130232000 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob blows bubbles; SpongeBob accidentally rips his pants while trying to impress Sandy Cheeks at Mussel Beach.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203041000 +0000" stop="20261203042000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Bugs Bunny and Daffy Duck travel to Nepal.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130232000 +0000" stop="20261130234600 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob micromanages an all-out shindig for the denizens of Bikini Bottom.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203042000 +0000" stop="20261203043000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Wile E. Coyote tries to stop Road Runner by tripping him, luring him into a hole, and giving him iron bird seed.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261130234600 +0000" stop="20261201001200 +0000">
-    <title lang="zh">SpongeBob SquarePants</title>
-    <desc>SpongeBob and Patrick throw snowballs at Squidward; Mr. Krabs has a garage sale.</desc>
-    <date>20261130</date>
+  <programme channel="Boomerang.us@SD" start="20261203043000 +0000" stop="20261203044000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Wile E. Coyote becomes Bugs' new neighbor; while the Coyote pretends to be his friend, his real intentions shine.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203044000 +0000" stop="20261203045000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>A tired businessman goes to Elmer's hotel for some peace and quiet; the only problem is that Daffy is a bellman who doesn't know how to be quiet; every time the businessman is disturbed he hits Elmer, which turns out to be a lot.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203045000 +0000" stop="20261203050000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Bugs tries to protect a castle by kicking Sam the Terrible out and not letting him back in.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203050000 +0000" stop="20261203051000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Coyote uses a slingshot and a grenade in a toy airplane to try and catch the Road Runner.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203051000 +0000" stop="20261203052000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Road Runner runs so fast the road warps, frustrating the Coyote's attempts to catch him using products like a rocket-powered motorcycle and magnet to no avail, leading to his usual, painful failure.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203052000 +0000" stop="20261203053000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>The Tasmanian Devil escapes from captivity aboard a cargo ship and runs ashore, where the hungry beast decides to eat Bugs Bunny.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203053000 +0000" stop="20261203054000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>A duckling gets left behind and Jerry tries to teach him to swim, but Tom tries to catch the duck.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203054000 +0000" stop="20261203055000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Tom is told he won't get any more food from the ranch cook until he gets rid of Jerry.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203055000 +0000" stop="20261203060000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Spike the bulldog warns Tom not to wake up his sleeping son Tyke.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203060000 +0000" stop="20261203061000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Professor Jerry teaches Nibbles how to outwit cats.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203061000 +0000" stop="20261203062000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Tom pursues Jerry and Nibbles after they turn the kitchen into a skating rink.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203062000 +0000" stop="20261203063000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Butch disguises himself as a baby to get fed by Tom.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203063000 +0000" stop="20261203064000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Tom and Jerry are befriended by a mouse named Topo while touring Naples, Italy.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203064000 +0000" stop="20261203065000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>The husband and wife decide either Tom or Spike must go.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203065000 +0000" stop="20261203070000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>After deciding to fly south for winter, Quacker inadvertently lands on Tom's plate.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203070000 +0000" stop="20261203071000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Spike tries to ensure that he and his son have a peaceful picnic.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203071000 +0000" stop="20261203072000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Jerry paints Tom white and sells him to a pet shop, only to have Joan buy the mouse and bring him home.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203072000 +0000" stop="20261203073000 +0000">
+    <title lang="zh">Tom &amp; Jerry</title>
+    <desc>Jerry teaches Tuffy a lesson on what it means to be a brave Mouseketeer.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203073000 +0000" stop="20261203080000 +0000">
+    <title lang="zh">The Scooby-Doo Show</title>
+    <desc>In Washington D.C., the gang gets locked up in the Smithsonian Institute for the night.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203080000 +0000" stop="20261203083000 +0000">
+    <title lang="zh">The Scooby-Doo Show</title>
+    <desc>Scooby and the gang try to uncover the mystery behind the strange appearance of vampire bats at their friend's 18th birthday party.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203083000 +0000" stop="20261203090000 +0000">
+    <title lang="zh">What's New Scooby-Doo?</title>
+    <desc>While attending the Grind Games, the gang runs into the ghost of an Alcatraz prisoner who is targeting members of the competition.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203090000 +0000" stop="20261203093000 +0000">
+    <title lang="zh">Codename: Kids Next Door</title>
+    <desc>When the Kids Next Door discover a plan to ruin Christmas, they must team up with Elfa Strike to save the day.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203093000 +0000" stop="20261203100000 +0000">
+    <title lang="zh">Codename: Kids Next Door</title>
+    <desc>The Kids think the school elections might be rigged.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203100000 +0000" stop="20261203103000 +0000">
+    <title lang="zh">Chowder</title>
+    <desc>Chowder goes on a wild chase to retrieve his hat; Mung attempts to curb Chowder's constant scatterbrained behavior.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203103000 +0000" stop="20261203110000 +0000">
+    <title lang="zh">Chowder</title>
+    <desc>Feeling underappreciated, Schnitzel decides to quit, but Mung and Chowder try to convince him to come back.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203110000 +0000" stop="20261203111500 +0000">
+    <title lang="zh">Clarence</title>
+    <desc>When Chelsea's cat goes missing, she is hesitant to ask for help, but Clarence is determined to find the lost pet.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203111500 +0000" stop="20261203113000 +0000">
+    <title lang="zh">Clarence</title>
+    <desc>With Jeff on vacation, Sumo and Clarence challenge each other to increasingly absurd and extreme dares.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203113000 +0000" stop="20261203114500 +0000">
+    <title lang="zh">Clarence</title>
+    <desc>Clarence uses a special jack-o-lantern to enter people's dreams, and learns that something is causing his friends to have nightmares.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203114500 +0000" stop="20261203120000 +0000">
+    <title lang="zh">Clarence</title>
+    <desc>Fostering newfound intellectual Sumo.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203120000 +0000" stop="20261203123000 +0000">
+    <title lang="zh">What's New Scooby-Doo?</title>
+    <desc>Halloween festivities are interrupted by a ghost and a bevy of living scarecrows.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203123000 +0000" stop="20261203130000 +0000">
+    <title lang="zh">What's New Scooby-Doo?</title>
+    <desc>Shaggy competes in a mini-golf tournament that is terrorized by a giant metallic clown.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203130000 +0000" stop="20261203131000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Sylvester Cat takes his son fishing.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203131000 +0000" stop="20261203132000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Sam marries an ugly widow for her money. His mean wife makes him do all the housework and entertain her big moronic son. It gets so bad for Sam, that he tries to kill the son by putting him in dangerous situations but all backfire onto Sam.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203132000 +0000" stop="20261203133000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Granny orders a new-fangled flying bird cage for Tweety, jet-powered and complete with a crash helmet; Tweety tries it out in the backyard and heckles Sylvester; Sylvester tries hard to catch him, but fails and ends up in bandages.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203133000 +0000" stop="20261203134000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Barnyard Dawg sneaks into an ostrich hatchery to steal an egg and place it under Foghorn Leghorn to get him to believe that he laid the egg.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203134000 +0000" stop="20261203135000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Chef Sam is in a pickle when the King demands his favorite meal Hasenpfeffer, a rabbit dish, until Bugs Bunny arrives at the kitchen door.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Boomerang.us@SD" start="20261203135000 +0000" stop="20261204000000 +0000">
+    <title lang="zh">Looney Tunes</title>
+    <desc>Bugs Bunny finds himself at odds with a ruthless lumberjack with a French Canadian accent who wants to control the water supply by building a series of dams.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -3048,7 +2600,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nicktoons.us@East" start="20261202134200 +0000" stop="20261203000000 +0000">
+  <programme channel="Nicktoons.us@East" start="20261202134200 +0000" stop="20261202140800 +0000">
     <title lang="zh">SpongeBob SquarePants</title>
     <desc>Mr. Krabs decides to start selling hot dogs; SpongeBob and Patrick discover a lost ship.</desc>
     <date>20261202</date>
@@ -3056,562 +2608,442 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261130015900 +0000" stop="20261130045900 +0000">
-    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
-    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261130045900 +0000" stop="20261130072900 +0000">
-    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
-    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261130072900 +0000" stop="20261130095900 +0000">
-    <title lang="zh">2022 Men's Lacrosse Championship -- Virginia vs. Syracuse</title>
-    <desc>The Cavaliers look to secure the 2022 ACC Championship in a matchup with the Orange in the Carrier Dome.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261130095900 +0000" stop="20261130130000 +0000">
-    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
-    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261130130000 +0000" stop="20261130153000 +0000">
-    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
-    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261130153000 +0000" stop="20261130175900 +0000">
-    <title lang="zh">2022 Men's Lacrosse Championship -- Virginia vs. Syracuse</title>
-    <desc>The Cavaliers look to secure the 2022 ACC Championship in a matchup with the Orange in the Carrier Dome.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261130175900 +0000" stop="20261130205900 +0000">
-    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
-    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261130205900 +0000" stop="20261130232900 +0000">
-    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
-    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261130232900 +0000" stop="20261201015900 +0000">
-    <title lang="zh">2022 Men's Lacrosse Championship -- Virginia vs. Syracuse</title>
-    <desc>The Cavaliers look to secure the 2022 ACC Championship in a matchup with the Orange in the Carrier Dome.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261201015900 +0000" stop="20261201045900 +0000">
-    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
-    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261201045900 +0000" stop="20261201072900 +0000">
-    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
-    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261201072900 +0000" stop="20261201095900 +0000">
-    <title lang="zh">2022 Men's Lacrosse Championship -- Virginia vs. Syracuse</title>
-    <desc>The Cavaliers look to secure the 2022 ACC Championship in a matchup with the Orange in the Carrier Dome.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261201095900 +0000" stop="20261201130000 +0000">
-    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
-    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261201130000 +0000" stop="20261201153000 +0000">
-    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
-    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261201153000 +0000" stop="20261201205900 +0000">
-    <title lang="zh">Football Classic</title>
-    <desc>The Panthers and the Demon Deacons face off in Charlotte for the 2021 trophy.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261201205900 +0000" stop="20261201232900 +0000">
-    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
-    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261201232900 +0000" stop="20261202015900 +0000">
-    <title lang="zh">2022 Men's Lacrosse Championship -- Virginia vs. Syracuse</title>
-    <desc>The Cavaliers look to secure the 2022 ACC Championship in a matchup with the Orange in the Carrier Dome.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261202015900 +0000" stop="20261202045900 +0000">
-    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
-    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202140800 +0000" stop="20261202143400 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob and Patrick throw snowballs at Squidward; Mr. Krabs has a garage sale.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261202045900 +0000" stop="20261202072900 +0000">
-    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
-    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202143400 +0000" stop="20261202150000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Mr. Krabs sells his restaurant and goes into early retirement; Squidward convinces SpongeBob that he has a laugh-related illness.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261202072900 +0000" stop="20261202095900 +0000">
-    <title lang="zh">2022 Men's Lacrosse Championship -- Virginia vs. Syracuse</title>
-    <desc>The Cavaliers look to secure the 2022 ACC Championship in a matchup with the Orange in the Carrier Dome.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202150000 +0000" stop="20261202152500 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob is in charge of delivering the secret Krabby Patty ingredient safely to the Krusty Krab; Plankton has a customer who eats at the Chum Bucket every day.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261202095900 +0000" stop="20261202130000 +0000">
-    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
-    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202152500 +0000" stop="20261202155000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Squidward finds himself in the freezer; karate sparring wreaks havoc.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ACCDigitalNetwork.us@SD" start="20261202130000 +0000" stop="20261203000000 +0000">
-    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
-    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202155000 +0000" stop="20261202161500 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>When Santa doesn't show up on Christmas morning, everyone in Bikini Bottom blames SpongeBob for getting their hopes up.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPNU.us@HD" start="20261130020000 +0000" stop="20261130040000 +0000">
-    <title lang="zh">30 for 30</title>
-    <desc>The fascinating backstory behind the famous/infamous 1988 "Catholics vs. Convicts" college football game between Notre Dame and the University of Miami. The slogan summarized the subtext of cultural and racial tensions brewing between the schools.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261130040000 +0000" stop="20261130060000 +0000">
-    <title lang="zh">30 for 30</title>
-    <desc>The polarizing beliefs and on-field successes of former Colorado football coach Bill McCartney.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261130060000 +0000" stop="20261130080000 +0000">
-    <title lang="zh">30 for 30</title>
-    <desc>Southern Methodist University's football program was riding high in the early '80s -- only to receive the "death penalty" from the NCAA after numerous rules violations.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261130080000 +0000" stop="20261130083000 +0000">
-    <title lang="zh">The Season: Ole Miss Football</title>
-    <desc>The stories of Rebel student-athletes, coaches and staff portray who they are as people.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261130083000 +0000" stop="20261130100000 +0000">
-    <title lang="zh">30 for 30</title>
-    <desc>The rise and fall of the USC Trojan football team under the nine-year leadership of Pete Carroll.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261130100000 +0000" stop="20261130130000 +0000">
-    <title lang="zh">College Football</title>
-    <desc>The No. 8 Wake Forest Demon Deacons (10-1, 7-1 ACC) play the Duke Blue Devils (7-4, 4-4) in Winston-Salem. Duke has won three of its last five matchups but fell 20-10 to Clemson in Week 12. Wake Forest seeks its ninth straight victory.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261130130000 +0000" stop="20261130160000 +0000">
-    <title lang="zh">College Football</title>
-    <desc>The Vanderbilt Commodores (4-7, 1-7 SEC) and the No. 5 Tennessee Volunteers (9-2, 6-2 SEC) face off at FirstBank Stadium. Tennessee aims for a four-game win streak after defeating LSU 27-13, while Vanderbilt looks to break a two-game skid.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261130160000 +0000" stop="20261130190000 +0000">
-    <title lang="zh">College Football</title>
-    <desc>The No. 4 Notre Dame Fighting Irish (10-1) and the Syracuse Orange (5-6) meet at JMA Wireless Dome. Notre Dame enters with a four-game win streak, including a 24-3 victory against SMU. Syracuse has alternating wins and losses in their last four.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261130190000 +0000" stop="20261130230000 +0000">
-    <title lang="zh">Live: Unsportsmanlike with Evan, Canty and Michelle</title>
-    <desc>Start the day off right with Chris Canty, Evan Cohen and Michelle Smallmon providing an energizing and informative way to take on the day. Sports, life and laughter are what it's all about.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261130230000 +0000" stop="20261201020000 +0000">
-    <title lang="zh">College Football</title>
-    <desc>The Georgia Tech Yellow Jackets visit the No. 1 Georgia Bulldogs at Sanford Stadium. Georgia Tech lost 50-29 to Wake Forest behind quarterback Alberto Mendoza, while Georgia rides a four-game win streak led by quarterback Gunner Stockton.</desc>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261201020000 +0000" stop="20261201050000 +0000">
-    <title lang="zh">College Football</title>
-    <desc>The Auburn Tigers (7-4, 4-4 SEC) visit the No. 6 Alabama Crimson Tide (9-2, 6-2) at Bryant-Denny Stadium. Auburn has won three straight after beating Samford 59-17, while Alabama seeks a fifth straight win after shutting out Chattanooga 47-0.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261201050000 +0000" stop="20261201080000 +0000">
-    <title lang="zh">College Football</title>
-    <desc>All the action from NCAA college football.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261201080000 +0000" stop="20261201100000 +0000">
-    <title lang="zh">30 for 30</title>
-    <desc>An exploration of the class and power dynamics in college sports through the interconnected journeys of one-time dynamic running back Maurice Clarett and former elite head coach Jim Tressel.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261201100000 +0000" stop="20261201130000 +0000">
-    <title lang="zh">College Football</title>
-    <desc>The No. 19 Louisville Cardinals (8-3) visit the Kentucky Wildcats (7-4) at Kroger Field. Louisville enters on a six-game win streak and beat Pittsburgh 42-10, while Kentucky seeks to snap a three-game skid after a 28-14 loss to Missouri.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261201130000 +0000" stop="20261201160000 +0000">
-    <title lang="zh">College Football</title>
-    <desc>The South Carolina Gamecocks (6-5) and the Clemson Tigers (7-4) meet at Memorial Stadium. South Carolina aims to break a two-game skid after falling to Georgia 34-6, while Clemson defeated Duke 20-10 behind quarterback Trent Pearman.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261201160000 +0000" stop="20261201190000 +0000">
-    <title lang="zh">College Football</title>
-    <desc>The Kansas Jayhawks visit the Oklahoma State Cowboys for an NCAA Division I FBS conference game. Kansas lost 31-29 in triple overtime to BYU with Isaiah Marshall, while Oklahoma State defeated Arizona State 30-27 in overtime with Drew Mestemaker.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261201190000 +0000" stop="20261201230000 +0000">
-    <title lang="zh">Live: Unsportsmanlike with Evan, Canty and Michelle</title>
-    <desc>Start the day off right with Chris Canty, Evan Cohen and Michelle Smallmon providing an energizing and informative way to take on the day. Sports, life and laughter are what it's all about.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261201230000 +0000" stop="20261202020000 +0000">
-    <title lang="zh">College Football</title>
-    <desc>The Baylor Bears (6-5, 4-4 Big 12) and the No. 18 Houston Cougars (8-3, 5-3 Big 12) meet at TDECU Stadium. Baylor aims to break a two-game skid after a 20-10 loss to Texas Tech, while Houston enters this game after a 34-31 victory over West Virginia.</desc>
-    <date>20261201</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme channel="ESPNU.us@HD" start="20261202020000 +0000" stop="20261202033000 +0000">
-    <title lang="zh">14 Days in Gainesville</title>
-    <desc>Explores the intersection of the Florida Gators' 1990 football season under Coach Steve Spurrier and the community panic surrounding the "Gainesville Ripper" murders.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202161500 +0000" stop="20261202163000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Perch Perkins fights for his job after he's fired and replaced by a robot anchorman; SpongeBob, Patrick and Squidward feel the heat when they become volunteer firefighters.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPNU.us@HD" start="20261202033000 +0000" stop="20261202050000 +0000">
-    <title lang="zh">SEC Storied</title>
-    <desc>The story of quarterback Tee Martin and the 1998 Tennessee Volunteers.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202163000 +0000" stop="20261202165500 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Sandy leads the scouts through space for scientific exploration, where SpongeBob finds life exists in the form of a Krabby Patty, Sandy studies the moon's gravitational effect on nuts, and Squidward goes to the dark side.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPNU.us@HD" start="20261202050000 +0000" stop="20261202053000 +0000">
-    <title lang="zh">College Football Live</title>
-    <desc>Want to know up-to-the-minute reports about your favorite college football team? ESPN has it covered with this weekday studio show, a roundtable format that emphasizes discussion and opinions on the sport's biggest stories and newsmakers. The half-hour program features a rotating roster of analysts that includes coaches, former players, and media personalities.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202165500 +0000" stop="20261202172000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>The gang heads to a food convention, but things go awry when they become stranded in the woods; SpongeBob accidentally fibs to his pen pal, but when his friend comes to visit, he must keep the ruse going.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPNU.us@HD" start="20261202053000 +0000" stop="20261202073000 +0000">
-    <title lang="zh">30 for 30</title>
-    <desc>The fascinating backstory behind the famous/infamous 1988 "Catholics vs. Convicts" college football game between Notre Dame and the University of Miami. The slogan summarized the subtext of cultural and racial tensions brewing between the schools.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202172000 +0000" stop="20261202174500 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>A new neighbor moves into town and becomes Squidward's best friend; SpongeBob helps Squidward prepare for a date.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPNU.us@HD" start="20261202073000 +0000" stop="20261202080000 +0000">
-    <title lang="zh">College Football Live</title>
-    <desc>Want to know up-to-the-minute reports about your favorite college football team? ESPN has it covered with this weekday studio show, a roundtable format that emphasizes discussion and opinions on the sport's biggest stories and newsmakers. The half-hour program features a rotating roster of analysts that includes coaches, former players, and media personalities.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202174500 +0000" stop="20261202181000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob tries to make a special Valentine for his best friend Patrick; SpongeBob has some fun with a piece of paper Squidward threw away.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPNU.us@HD" start="20261202080000 +0000" stop="20261202100000 +0000">
-    <title lang="zh">Live: College Basketball</title>
-    <desc>The Auburn Tigers (4-3) and the Clemson Tigers (4-4) meet in the SEC/ACC Men's Challenge at Littlejohn Coliseum. Auburn has alternated wins and losses in four games, while Clemson seeks to snap a three-game skid after falling 77-75 to Colorado State.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202181000 +0000" stop="20261202183500 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>After a freak jousting accident, SpongeBob and Patrick are transported to a medieval version of Bikini Bottom.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPNU.us@HD" start="20261202100000 +0000" stop="20261202120000 +0000">
-    <title lang="zh">Live: College Basketball</title>
-    <desc>The Syracuse Orange (5-2) take on the Oklahoma Sooners (5-2) in the SEC/ACC Men's Challenge at Lloyd Noble Center. Syracuse seeks a fourth straight victory following a 74-53 win over UAlbany, while Oklahoma beat Purdue 70-63 in its previous game.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202183500 +0000" stop="20261202190000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Squidward gets caught speeding and is sent to boating school; Mr. Krabs launches a tabloid newspaper.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPNU.us@HD" start="20261202120000 +0000" stop="20261202123000 +0000">
-    <title lang="zh">The Season: Ole Miss Football</title>
-    <desc>The stories of Rebel student-athletes, coaches and staff portray who they are as people.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202190000 +0000" stop="20261202192600 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob gains a lot of new friends when he becomes wealthy; Squidward tries to avoid SpongeBob while on his way to an audition for the Bikini Bottom Men's Chorus.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPNU.us@HD" start="20261202123000 +0000" stop="20261202130000 +0000">
-    <title lang="zh">TrueSouth</title>
-    <desc>John T. Edge travels around the region, introducing viewers to Southern tastemakers, food, culture and history.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202192600 +0000" stop="20261202195200 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Everyone in Bikini Bottom competes in a worm-sled race to the South Pole.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPNU.us@HD" start="20261202130000 +0000" stop="20261203000000 +0000">
-    <title lang="zh">College Basketball</title>
-    <desc>The Tar Heels (5-2) host the Razorbacks (4-3) in the SEC/ACC Men's Challenge in Chapel Hill. Arkansas has alternated wins and losses in four games, falling 70-67 to Michigan State. North Carolina seeks to rebound from a 72-59 loss to West Virginia.</desc>
+  <programme channel="Nicktoons.us@East" start="20261202195200 +0000" stop="20261202201800 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Mrs. Puff's new substitute teacher gives SpongeBob a crash course in driving; Mr. Krabs and Plankton must work together after discovering a well of miracle-grease under their restaurants.</desc>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130020000 +0000" stop="20261130040000 +0000">
-    <title lang="zh">Live: College Basketball</title>
-    <desc>From Nationwide Arena in Columbus, Ohio.</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261202201800 +0000" stop="20261202204400 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Plankton wins the cutest baby contest and becomes the face of a baby food brand; when Squidward's one-off portrait of SpongeBob takes the art world by storm, he has no choice but to produce more.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130040000 +0000" stop="20261130043000 +0000">
-    <title lang="zh">College Basketball Live Scoreboard</title>
-    <desc>All the latest scores and highlights from college basketball.</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261202204400 +0000" stop="20261202211000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>When SpongeBob hides the secret Krabby Patty formula in his home, Gary must protect it from Plankton; Sandy must save the day when a freak accident causes everyone in town to become as stupid as Patrick.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130043000 +0000" stop="20261130063000 +0000">
-    <title lang="zh">Live: College Basketball</title>
-    <desc>The South Florida Bulls (4-3) face the Saint Louis Billikens (4-3) in the A10/American Showcase. South Florida enters off a 100-67 rout of Stetson, while Saint Louis snapped a three-game skid by edging Stanford 66-64 in its previous game.</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261202211000 +0000" stop="20261202213600 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Squidward threatens to take legal action against Mr. Krabs when he gets hurt on the job; Mr. Krabs and Plankton find a common enemy in the new Flabby Patty restaurant.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130063000 +0000" stop="20261130070000 +0000">
-    <title lang="zh">College Basketball Live Scoreboard</title>
-    <desc>All the latest scores and highlights from college basketball.</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261202213600 +0000" stop="20261202220200 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob and his pals journey to the North Pole to give Santa a present.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130070000 +0000" stop="20261130080000 +0000">
-    <title lang="zh">Live: NCAA Women's Volleyball Selection Show</title>
-    <desc>NCAA Women's Volleyball Tournament selections, matchups and sites are announced.</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261202220200 +0000" stop="20261202222800 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Mr. Krabs' mother starts to date; SpongeBob wants to make his own version of the "Mermaid Man and Barnacle Boy" movie.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130080000 +0000" stop="20261130090000 +0000">
-    <title lang="zh">Live: SportsCenter</title>
-    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261202222800 +0000" stop="20261202225400 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Mr. Krabs interferes with Pearl's slumber party preparations; SpongeBob decides to give Gary a makeover before entering him in a pet show.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130090000 +0000" stop="20261130093000 +0000">
-    <title lang="zh">Live: SportsCenter</title>
-    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261202225400 +0000" stop="20261202232000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob tries to make a special Valentine for his best friend Patrick; SpongeBob has some fun with a piece of paper Squidward threw away.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130093000 +0000" stop="20261130103000 +0000">
-    <title lang="zh">Cade Cunningham as Deuce Sangfroid</title>
-    <desc />
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261202232000 +0000" stop="20261202234600 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob is challenged by E.V.I.L. to make a delivery to their secret lair in 10 minutes or less; when Mr. Krabs gets trapped inside Pearl's new boat, he must pretend to be its engine to avoid being caught.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130103000 +0000" stop="20261130120000 +0000">
-    <title lang="zh">Portrait of an Artist: Stephen Curry</title>
-    <desc>Follows the journey to Curry's 4,000th career 3-pointer while exploring the creativity, discipline and repetition behind the shooting craft that changed basketball.</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261202234600 +0000" stop="20261203001200 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Karen tells the fairy tale of a nerd trying to steal an action figure from his three little neighbors; Squidward hosts a secret We Hate SpongeBob Club at his house.</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130120000 +0000" stop="20261130123000 +0000">
-    <title lang="zh">Live: SportsCenter</title>
-    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261203001200 +0000" stop="20261203003800 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Mr. Krabs convinces SpongeBob and Patrick to join him on a treasure hunt; SpongeBob gets on the wrong bus.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130123000 +0000" stop="20261130140000 +0000">
-    <title lang="zh">Live: SportsCenter With Scott Van Pelt</title>
-    <desc>SVP's up at midnight and bringing his unique perspective on games people play to "SportsCenter" viewers. The hourlong, late-night show is driven by the host's self-deprecating wit and passion for sports, with featured elements, including Van Pelt's nightly "1 Big Thing" commentary and a weekly look back at the moments that drove bettors wild in "Bad Beats." The show also delivers what "SportsCente</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261203003800 +0000" stop="20261203010400 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob learns that imitation is the sincerest form of flattery; when worms move in to SpongeBob's holes, he has to hide his disgusting new friends from everyone else.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130140000 +0000" stop="20261130150000 +0000">
-    <title lang="zh">Live: SportsCenter</title>
-    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261203010400 +0000" stop="20261203013000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob and Patrick throw snowballs at Squidward; Mr. Krabs has a garage sale.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130150000 +0000" stop="20261130160000 +0000">
-    <title lang="zh">Live: SportsCenter</title>
-    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261203013000 +0000" stop="20261203015600 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Patrick's big sister Samantha comes for a visit.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130160000 +0000" stop="20261130170000 +0000">
-    <title lang="zh">SportsCenter</title>
-    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261203015600 +0000" stop="20261203022200 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Sandy Squirrel is homesick; Plankton tries to get SpongeBob to be mean.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130170000 +0000" stop="20261130180000 +0000">
-    <title lang="zh">SportsCenter</title>
-    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261203022200 +0000" stop="20261203024800 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Patrick becomes smart after he gets hit on the head; Sandy's experiment causes SpongeBob and Squidward to meld into one body.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130180000 +0000" stop="20261130190000 +0000">
-    <title lang="zh">SportsCenter</title>
-    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261203024800 +0000" stop="20261203031400 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob, Patrick and Squidward are swept away to a remote tropical island by a giant wave.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130190000 +0000" stop="20261130200000 +0000">
-    <title lang="zh">SportsCenter</title>
-    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261203031400 +0000" stop="20261203034000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Squidward and Plankton come together to make their very own stage play where SpongeBob is cast as the villain; Sandy decides to give herself gills so she can truly experience Bikini Bottom.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130200000 +0000" stop="20261130210000 +0000">
-    <title lang="zh">Live: SportsCenter</title>
-    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261203034000 +0000" stop="20261203040700 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob and Squidward try to sell Krabby Patties from a food truck in the darkest depths of the ocean; Pearl and Narlene have a whales' day out in the big city.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130210000 +0000" stop="20261130230000 +0000">
-    <title lang="zh">Live: Get Up</title>
-    <desc>ESPN's morning show features host Mike Greenberg with a rotating and diverse group of analysts opining about and analyzing the latest news from the world of sports. The two-hour, personality-driven show originates from Hudson Square in Lower Manhattan, a modern media hub for ESPN and The Walt Disney Company's New York-based teams. Greenberg, aka "Greeny," is formerly one-half of ESPN Radio's longt</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261203040700 +0000" stop="20261203043300 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>When Santa doesn't show up on Christmas morning, everyone in Bikini Bottom blames SpongeBob for getting their hopes up.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261130230000 +0000" stop="20261201010000 +0000">
-    <title lang="zh">Live: First Take</title>
-    <desc>Stephen A. Smith hosts this weekday morning sports debate show. Smith provides his expert takes on the day's trending sports topics and under-the-radar news. They're regularly joined by veteran analysts and the top guests in sports and entertainment.</desc>
-    <date>20261130</date>
+  <programme channel="Nicktoons.us@East" start="20261203043300 +0000" stop="20261203052500 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>When Plankton takes over the North Pole, SpongeBob, Mr. Krabs and a group of misfits team up to save Christmas.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203052500 +0000" stop="20261203055100 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Sandy leads the scouts through space for scientific exploration, where SpongeBob finds life exists in the form of a Krabby Patty, Sandy studies the moon's gravitational effect on nuts, and Squidward goes to the dark side.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203055100 +0000" stop="20261203061700 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Mr. Krabs turns the Krusty Krab into a hotel; SpongeBob's record of failed boating tests causes Mrs. Puff to lose her job.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203061700 +0000" stop="20261203064300 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob gains a lot of new friends when he becomes wealthy; Squidward tries to avoid SpongeBob while on his way to an audition for the Bikini Bottom Men's Chorus.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203064300 +0000" stop="20261203071000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Everyone in Bikini Bottom competes in a worm-sled race to the South Pole.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203071000 +0000" stop="20261203073600 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Frustrated that he's seen as cute instead of evil, Plankton builds a robot to punish anyone who says "aww!"; Patrick crushes the mailman, so he and SpongeBob deliver the mail around Bikini Bottom.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203073600 +0000" stop="20261203080200 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Mr. Krabs and Plankton must learn to get along after ending up shipwrecked on an island; SpongeBob and Squidina try to start their very own Captain Quasar fan club after being kicked out of Bubble Bass's.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203080200 +0000" stop="20261203082900 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Mr. Krabs turns a hole in the wall of his restaurant into a drive-through window; a famous race car driver's son teaches SpongeBob how to drive.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203082900 +0000" stop="20261203085500 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>When one of Sandy's experiments goes awry, the Cheeks family team up to save Christmas in Bikini Bottom.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203085500 +0000" stop="20261203092100 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>The Flying Dutchman takes up residence at SpongeBob's house; the beneficiaries of Sandy's treedome pay her a visit.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203092100 +0000" stop="20261203094700 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Mr. Krabs wants to manage SpongeBob and Patrick as a tag team wrestling duo; SpongeBob searches for a rare trading card.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203094700 +0000" stop="20261203101300 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Squidward spends a day at the laundromat with his fellow Bikini Bottomites; SpongeBob and Patrick must track down Old Man Jenkins' prized worm hog.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203101300 +0000" stop="20261203104000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob plays April Fools' Day pranks; SpongeBob disrupts the Fry Cook Hall of Fame.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203104000 +0000" stop="20261203110600 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Mr. Krabs' customers abandon him when SpongeBob starts cooking at home; when Plankton gets kicked out of the house, SpongeBob must teach him how to win his computer wife back.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203110600 +0000" stop="20261203113200 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Squidward and Plankton come together to make their very own stage play where SpongeBob is cast as the villain; Sandy decides to give herself gills so she can truly experience Bikini Bottom.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203113200 +0000" stop="20261203115800 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Patrick and SpongeBob learn to tie their shoes; Squidward is in charge of the Krusty Krab.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203115800 +0000" stop="20261203122400 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Mr. Krabs wants to throw a birthday party for Pearl; SpongeBob receives an invitation to take part in a competition.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203122400 +0000" stop="20261203125000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob wants to learn about Vikings; SpongeBob leaves boating school to go to a book signing.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203125000 +0000" stop="20261203131600 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>SpongeBob falls asleep on the bus and ends up in a town full of Bikini Bottom doppelgängers; after Squidward loses his memory, he adopts a new tough guy persona.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203131600 +0000" stop="20261203134200 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Sandy leads the scouts through space for scientific exploration, where SpongeBob finds life exists in the form of a Krabby Patty, Sandy studies the moon's gravitational effect on nuts, and Squidward goes to the dark side.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nicktoons.us@East" start="20261203134200 +0000" stop="20261204000000 +0000">
+    <title lang="zh">SpongeBob SquarePants</title>
+    <desc>Mr. Krabs warns SpongeBob to stay away from fishhooks; SpongeBob summons his favorite superheroes for so-called emergencies.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -3856,7 +3288,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="ESPN.us@HD" start="20261202133000 +0000" stop="20261203000000 +0000">
+  <programme channel="ESPN.us@HD" start="20261202133000 +0000" stop="20261202143000 +0000">
     <title lang="zh">Live: SportsCenter</title>
     <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
     <date>20261202</date>
@@ -3864,50 +3296,610 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nosey.us@US" start="20261130030000 +0000" stop="20261130070000 +0000">
-    <title lang="zh">Channel No Longer Available</title>
-    <desc>This channel is no longer available.</desc>
-    <date>20261130</date>
+  <programme channel="ESPN.us@HD" start="20261202143000 +0000" stop="20261202153000 +0000">
+    <title lang="zh">Live: SportsCenter</title>
+    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nosey.us@US" start="20261130070000 +0000" stop="20261130110000 +0000">
-    <title lang="zh">Channel No Longer Available</title>
-    <desc>This channel is no longer available.</desc>
-    <date>20261130</date>
+  <programme channel="ESPN.us@HD" start="20261202153000 +0000" stop="20261202163000 +0000">
+    <title lang="zh">SportsCenter</title>
+    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nosey.us@US" start="20261130110000 +0000" stop="20261130150000 +0000">
-    <title lang="zh">Channel No Longer Available</title>
-    <desc>This channel is no longer available.</desc>
-    <date>20261130</date>
+  <programme channel="ESPN.us@HD" start="20261202163000 +0000" stop="20261202170000 +0000">
+    <title lang="zh">SportsCenter</title>
+    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nosey.us@US" start="20261130150000 +0000" stop="20261130190000 +0000">
-    <title lang="zh">Channel No Longer Available</title>
-    <desc>This channel is no longer available.</desc>
-    <date>20261130</date>
+  <programme channel="ESPN.us@HD" start="20261202170000 +0000" stop="20261202180000 +0000">
+    <title lang="zh">SportsCenter</title>
+    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nosey.us@US" start="20261130190000 +0000" stop="20261130230000 +0000">
-    <title lang="zh">Channel No Longer Available</title>
-    <desc>This channel is no longer available.</desc>
-    <date>20261130</date>
+  <programme channel="ESPN.us@HD" start="20261202180000 +0000" stop="20261202190000 +0000">
+    <title lang="zh">SportsCenter</title>
+    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
+    <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nosey.us@US" start="20261130230000 +0000" stop="20261201030000 +0000">
-    <title lang="zh">Channel No Longer Available</title>
-    <desc>This channel is no longer available.</desc>
-    <date>20261130</date>
+  <programme channel="ESPN.us@HD" start="20261202190000 +0000" stop="20261202200000 +0000">
+    <title lang="zh">SportsCenter</title>
+    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261202200000 +0000" stop="20261202210000 +0000">
+    <title lang="zh">Live: SportsCenter</title>
+    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261202210000 +0000" stop="20261202230000 +0000">
+    <title lang="zh">Live: Get Up</title>
+    <desc>ESPN's morning show features host Mike Greenberg with a rotating and diverse group of analysts opining about and analyzing the latest news from the world of sports. The two-hour, personality-driven show originates from Hudson Square in Lower Manhattan, a modern media hub for ESPN and The Walt Disney Company's New York-based teams. Greenberg, aka "Greeny," is formerly one-half of ESPN Radio's longt</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261202230000 +0000" stop="20261203010000 +0000">
+    <title lang="zh">Live: First Take</title>
+    <desc>Stephen A. Smith hosts this weekday morning sports debate show. Smith provides his expert takes on the day's trending sports topics and under-the-radar news. They're regularly joined by veteran analysts and the top guests in sports and entertainment.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261203010000 +0000" stop="20261203030000 +0000">
+    <title lang="zh">Live: The Pat McAfee Show</title>
+    <desc>Pat McAfee brings his humor and candor; he and his cast of characters unpack the day's top stories and interview the biggest names in sports.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261203030000 +0000" stop="20261203040000 +0000">
+    <title lang="zh">Live: Big Day With Peter Schrager</title>
+    <desc>Peter Schrager's daily show will feature rotating panelists focusing heavily on the NFL while also providing coverage of other major sports stories.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261203040000 +0000" stop="20261203050000 +0000">
+    <title lang="zh">Live: NBA Today</title>
+    <desc>In-depth, comprehensive daily coverage of all aspects of the NBA from expert analysts.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261203050000 +0000" stop="20261203060000 +0000">
+    <title lang="zh">NFL Live</title>
+    <desc>Host Laura Rutledge takes the helm of this weekday show featuring the likes of Marcus Spears, Dan Orlovsky, Mina Kimes, and Adam Schefter. The "NFL Live" crew entertains fans while offering all the latest news and analysis from across the NFL.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261203060000 +0000" stop="20261203063000 +0000">
+    <title lang="zh">Live: SportsCenter</title>
+    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261203063000 +0000" stop="20261203070000 +0000">
+    <title lang="zh">Live: Pardon the Interruption</title>
+    <desc>The debate is the story in this fast-paced, half-hour series hosted by former Washington Post sportswriters Tony Kornheiser and Michael Wilbon. The pair engage in high-energy discussions, conduct interviews and often argue over topics not even related to sports. Other sports reporters appear as guests and offer opinions on the top stories of the day.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261203070000 +0000" stop="20261203080000 +0000">
+    <title lang="zh">Live: SportsCenter</title>
+    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261203080000 +0000" stop="20261203081500 +0000">
+    <title lang="zh">Jim Valvano's ESPY Speech</title>
+    <desc>On March 4, 1993, shortly before his death, Jim Valvano gives an impassioned speech and announces the creation of The V Foundation.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261203081500 +0000" stop="20261203101500 +0000">
+    <title lang="zh">Live: College Basketball</title>
+    <desc>From John Paul Jones Arena in Charlottesville, Va.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261203101500 +0000" stop="20261203121500 +0000">
+    <title lang="zh">Live: College Basketball</title>
+    <desc>From Watsco Center in Coral Gables, Fla.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261203121500 +0000" stop="20261203133000 +0000">
+    <title lang="zh">Live: SportsCenter</title>
+    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPN.us@HD" start="20261203133000 +0000" stop="20261204000000 +0000">
+    <title lang="zh">Live: SportsCenter</title>
+    <desc>The latest news, highlights and inside information from every corner of the sports world is presented each day on "SportsCenter," ESPN's first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live "SportsCenter" morning block that emphasizes fast-paced, highlights-dri</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261201015900 +0000" stop="20261201045900 +0000">
+    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
+    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261201045900 +0000" stop="20261201072900 +0000">
+    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
+    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261201072900 +0000" stop="20261201095900 +0000">
+    <title lang="zh">2022 Men's Lacrosse Championship -- Virginia vs. Syracuse</title>
+    <desc>The Cavaliers look to secure the 2022 ACC Championship in a matchup with the Orange in the Carrier Dome.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261201095900 +0000" stop="20261201130000 +0000">
+    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
+    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261201130000 +0000" stop="20261201153000 +0000">
+    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
+    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261201153000 +0000" stop="20261201205900 +0000">
+    <title lang="zh">Football Classic</title>
+    <desc>The Panthers and the Demon Deacons face off in Charlotte for the 2021 trophy.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261201205900 +0000" stop="20261201232900 +0000">
+    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
+    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261201232900 +0000" stop="20261202015900 +0000">
+    <title lang="zh">2022 Men's Lacrosse Championship -- Virginia vs. Syracuse</title>
+    <desc>The Cavaliers look to secure the 2022 ACC Championship in a matchup with the Orange in the Carrier Dome.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261202015900 +0000" stop="20261202045900 +0000">
+    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
+    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261202045900 +0000" stop="20261202072900 +0000">
+    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
+    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261202072900 +0000" stop="20261202095900 +0000">
+    <title lang="zh">2022 Men's Lacrosse Championship -- Virginia vs. Syracuse</title>
+    <desc>The Cavaliers look to secure the 2022 ACC Championship in a matchup with the Orange in the Carrier Dome.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261202095900 +0000" stop="20261202130000 +0000">
+    <title lang="zh">2022 Softball Championship -- Clemson vs. Florida State</title>
+    <desc>The Tigers and Seminoles go down the wire for the 2022 ACC Softball Championship. From May 14, 2022.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261202130000 +0000" stop="20261202160000 +0000">
+    <title lang="zh">2022 Women's Lacrosse Championship -- Boston College vs. North Carolina</title>
+    <desc>The top two teams in the nation in Women's Lacrosse face off for the 2022 ACC Women's Championship. From May 22, 2022.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261202160000 +0000" stop="20261202190000 +0000">
+    <title lang="zh">Football Classic</title>
+    <desc>In a repeat of 2007's game, Virginia Tech took the ACC crown over Boston College. Tyrod Taylor was game MVP.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261202190000 +0000" stop="20261202213000 +0000">
+    <title lang="zh">Football Classic</title>
+    <desc>Seminoles QB EJ Manuel faces off with Hokies QB Tyrod Taylor in the Championship. From Dec. 4, 2010.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261202213000 +0000" stop="20261203003000 +0000">
+    <title lang="zh">Football Classic</title>
+    <desc>DeAndre Hopkins, Tajh Boyd and Sammy Watkins take on Logan Thomas and the Hokies. From Dec. 3, 2011.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261203003000 +0000" stop="20261203030000 +0000">
+    <title lang="zh">Football Classic</title>
+    <desc>The Seminoles and the Yellow Jackets face off in Charlotte for the ACC championship.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261203030000 +0000" stop="20261203060000 +0000">
+    <title lang="zh">Football Classic</title>
+    <desc>Jameis Winston, Devonta Freeman and Kelvin Benjamin lead FSU's high-powered offense in the Championship. From Dec. 7, 2013.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261203060000 +0000" stop="20261203090000 +0000">
+    <title lang="zh">Football Classic</title>
+    <desc>Dalvin Cook leads the 'Noles in a close game against Georgia Tech.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261203090000 +0000" stop="20261203123000 +0000">
+    <title lang="zh">Football Classic</title>
+    <desc>Clemson captured their first ACC Championship since 2011 with a 45-37 win over North Carolina. From Dec. 5, 2015.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ACCDigitalNetwork.us@SD" start="20261203123000 +0000" stop="20261204000000 +0000">
+    <title lang="zh">Football Replay</title>
+    <desc>The Clemson Tigers look to make it back-to-back ACC Championships. From Dec. 03, 2016.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261201020000 +0000" stop="20261201050000 +0000">
+    <title lang="zh">College Football</title>
+    <desc>The Auburn Tigers (7-4, 4-4 SEC) visit the No. 6 Alabama Crimson Tide (9-2, 6-2) at Bryant-Denny Stadium. Auburn has won three straight after beating Samford 59-17, while Alabama seeks a fifth straight win after shutting out Chattanooga 47-0.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261201050000 +0000" stop="20261201080000 +0000">
+    <title lang="zh">College Football</title>
+    <desc>All the action from NCAA college football.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261201080000 +0000" stop="20261201100000 +0000">
+    <title lang="zh">30 for 30</title>
+    <desc>An exploration of the class and power dynamics in college sports through the interconnected journeys of one-time dynamic running back Maurice Clarett and former elite head coach Jim Tressel.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261201100000 +0000" stop="20261201130000 +0000">
+    <title lang="zh">College Football</title>
+    <desc>The No. 19 Louisville Cardinals (8-3) visit the Kentucky Wildcats (7-4) at Kroger Field. Louisville enters on a six-game win streak and beat Pittsburgh 42-10, while Kentucky seeks to snap a three-game skid after a 28-14 loss to Missouri.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261201130000 +0000" stop="20261201160000 +0000">
+    <title lang="zh">College Football</title>
+    <desc>The South Carolina Gamecocks (6-5) and the Clemson Tigers (7-4) meet at Memorial Stadium. South Carolina aims to break a two-game skid after falling to Georgia 34-6, while Clemson defeated Duke 20-10 behind quarterback Trent Pearman.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261201160000 +0000" stop="20261201190000 +0000">
+    <title lang="zh">College Football</title>
+    <desc>The Kansas Jayhawks visit the Oklahoma State Cowboys for an NCAA Division I FBS conference game. Kansas lost 31-29 in triple overtime to BYU with Isaiah Marshall, while Oklahoma State defeated Arizona State 30-27 in overtime with Drew Mestemaker.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261201190000 +0000" stop="20261201230000 +0000">
+    <title lang="zh">Live: Unsportsmanlike with Evan, Canty and Michelle</title>
+    <desc>Start the day off right with Chris Canty, Evan Cohen and Michelle Smallmon providing an energizing and informative way to take on the day. Sports, life and laughter are what it's all about.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261201230000 +0000" stop="20261202020000 +0000">
+    <title lang="zh">College Football</title>
+    <desc>The Baylor Bears (6-5, 4-4 Big 12) and the No. 18 Houston Cougars (8-3, 5-3 Big 12) meet at TDECU Stadium. Baylor aims to break a two-game skid after a 20-10 loss to Texas Tech, while Houston enters this game after a 34-31 victory over West Virginia.</desc>
+    <date>20261201</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202020000 +0000" stop="20261202033000 +0000">
+    <title lang="zh">14 Days in Gainesville</title>
+    <desc>Explores the intersection of the Florida Gators' 1990 football season under Coach Steve Spurrier and the community panic surrounding the "Gainesville Ripper" murders.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202033000 +0000" stop="20261202050000 +0000">
+    <title lang="zh">SEC Storied</title>
+    <desc>The story of quarterback Tee Martin and the 1998 Tennessee Volunteers.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202050000 +0000" stop="20261202053000 +0000">
+    <title lang="zh">College Football Live</title>
+    <desc>Want to know up-to-the-minute reports about your favorite college football team? ESPN has it covered with this weekday studio show, a roundtable format that emphasizes discussion and opinions on the sport's biggest stories and newsmakers. The half-hour program features a rotating roster of analysts that includes coaches, former players, and media personalities.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202053000 +0000" stop="20261202073000 +0000">
+    <title lang="zh">30 for 30</title>
+    <desc>The fascinating backstory behind the famous/infamous 1988 "Catholics vs. Convicts" college football game between Notre Dame and the University of Miami. The slogan summarized the subtext of cultural and racial tensions brewing between the schools.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202073000 +0000" stop="20261202080000 +0000">
+    <title lang="zh">College Football Live</title>
+    <desc>Want to know up-to-the-minute reports about your favorite college football team? ESPN has it covered with this weekday studio show, a roundtable format that emphasizes discussion and opinions on the sport's biggest stories and newsmakers. The half-hour program features a rotating roster of analysts that includes coaches, former players, and media personalities.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202080000 +0000" stop="20261202100000 +0000">
+    <title lang="zh">Live: College Basketball</title>
+    <desc>The Auburn Tigers (4-3) and the Clemson Tigers (4-4) meet in the SEC/ACC Men's Challenge at Littlejohn Coliseum. Auburn has alternated wins and losses in four games, while Clemson seeks to snap a three-game skid after falling 77-75 to Colorado State.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202100000 +0000" stop="20261202120000 +0000">
+    <title lang="zh">Live: College Basketball</title>
+    <desc>The Syracuse Orange (5-2) take on the Oklahoma Sooners (5-2) in the SEC/ACC Men's Challenge at Lloyd Noble Center. Syracuse seeks a fourth straight victory following a 74-53 win over UAlbany, while Oklahoma beat Purdue 70-63 in its previous game.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202120000 +0000" stop="20261202123000 +0000">
+    <title lang="zh">The Season: Ole Miss Football</title>
+    <desc>The stories of Rebel student-athletes, coaches and staff portray who they are as people.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202123000 +0000" stop="20261202130000 +0000">
+    <title lang="zh">TrueSouth</title>
+    <desc>John T. Edge travels around the region, introducing viewers to Southern tastemakers, food, culture and history.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202130000 +0000" stop="20261202150000 +0000">
+    <title lang="zh">College Basketball</title>
+    <desc>The Tar Heels (5-2) host the Razorbacks (4-3) in the SEC/ACC Men's Challenge in Chapel Hill. Arkansas has alternated wins and losses in four games, falling 70-67 to Michigan State. North Carolina seeks to rebound from a 72-59 loss to West Virginia.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202150000 +0000" stop="20261202170000 +0000">
+    <title lang="zh">College Basketball</title>
+    <desc>The No. 3 Florida Gators (7-1) host the No. 16 Duke Blue Devils in the SEC/ACC Men's Challenge at Tower Hill Arena. Duke brings a two-game win streak after beating UConn 77-63. Florida seeks a third straight win after a 76-67 win over Milwaukee.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202170000 +0000" stop="20261202190000 +0000">
+    <title lang="zh">College Basketball</title>
+    <desc>The SEC/ACC Men's Challenge continues as the Eagles (7-1) play the Bulldogs (6-2) at Stegeman Coliseum. Boston College saw its seven-game win streak end after a 70-59 loss to Cincinnati. Georgia seeks a rebound from an 88-76 loss to UCF.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202190000 +0000" stop="20261202230000 +0000">
+    <title lang="zh">Live: Unsportsmanlike with Evan, Canty and Michelle</title>
+    <desc>Start the day off right with Chris Canty, Evan Cohen and Michelle Smallmon providing an energizing and informative way to take on the day. Sports, life and laughter are what it's all about.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261202230000 +0000" stop="20261203010000 +0000">
+    <title lang="zh">College Basketball</title>
+    <desc>From Thompson-Boling Arena in Knoxville, Tenn.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261203010000 +0000" stop="20261203030000 +0000">
+    <title lang="zh">College Basketball</title>
+    <desc>The No. 7 Texas Longhorns clash with the No. 25 Louisville Cardinals at the KFC Yum! Center in Kentucky. Texas looks to stay unbeaten after beating Saint Mary's 76-73, while 7-1 Louisville aims for six straight wins after routing Creighton 96-69.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261203030000 +0000" stop="20261203043000 +0000">
+    <title lang="zh">SEC Storied</title>
+    <desc>Exploring the personal and professional life of former NFL and Ole Miss quarterback Archie Manning and his family.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261203043000 +0000" stop="20261203050000 +0000">
+    <title lang="zh">The Season: Ole Miss Football</title>
+    <desc>The stories of Rebel student-athletes, coaches and staff portray who they are as people.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261203050000 +0000" stop="20261203053000 +0000">
+    <title lang="zh">The Difference: LSU Football</title>
+    <desc>Behind the scenes in Year 1 of Lane Kiffin's tenure as LSU football's head coach.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261203053000 +0000" stop="20261203060000 +0000">
+    <title lang="zh">The Difference: LSU Football</title>
+    <desc>Behind the scenes in Year 1 of Lane Kiffin's tenure as LSU football's head coach.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261203060000 +0000" stop="20261203080000 +0000">
+    <title lang="zh">Live: Women's College Basketball</title>
+    <desc>From Exactech Arena in Gainesville, Fla.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261203080000 +0000" stop="20261203081500 +0000">
+    <title lang="zh">Jim Valvano's ESPY Speech</title>
+    <desc>On March 4, 1993, shortly before his death, Jim Valvano gives an impassioned speech and announces the creation of The V Foundation.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261203081500 +0000" stop="20261203101500 +0000">
+    <title lang="zh">Live: Women's College Basketball</title>
+    <desc>From Pavilion at Ole Miss in Oxford, Miss.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261203101500 +0000" stop="20261203121500 +0000">
+    <title lang="zh">Live: College Basketball</title>
+    <desc>From Reed Arena in College Station, Texas.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261203121500 +0000" stop="20261203123000 +0000">
+    <title lang="zh">TrueSouth</title>
+    <desc>Greek natives and their kin built the Birmingham restaurant scene, from barbecue joints to hot dog stands to steakhouses; Bright Star, founded in 1907, is the old guard and Johnny's is the new guard Greek restaurant.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261203123000 +0000" stop="20261203130000 +0000">
+    <title lang="zh">The Difference: LSU Football</title>
+    <desc>Behind the scenes in Year 1 of Lane Kiffin's tenure as LSU football's head coach.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="ESPNU.us@HD" start="20261203130000 +0000" stop="20261204000000 +0000">
+    <title lang="zh">College Basketball</title>
+    <desc>From John Paul Jones Arena in Charlottesville, Va.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -3976,10 +3968,58 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme channel="Nosey.us@US" start="20261202110000 +0000" stop="20261203000000 +0000">
+  <programme channel="Nosey.us@US" start="20261202110000 +0000" stop="20261202150000 +0000">
     <title lang="zh">Channel No Longer Available</title>
     <desc>This channel is no longer available.</desc>
     <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261202150000 +0000" stop="20261202190000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261202190000 +0000" stop="20261202230000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261202230000 +0000" stop="20261203030000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261203030000 +0000" stop="20261203070000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261203070000 +0000" stop="20261203110000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme channel="Nosey.us@US" start="20261203110000 +0000" stop="20261204000000 +0000">
+    <title lang="zh">Channel No Longer Available</title>
+    <desc>This channel is no longer available.</desc>
+    <date>20261203</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
